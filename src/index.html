@@ -96,10 +96,11 @@
       <div class="card">
         <div class="card-body">
           <p>1. Import the appropriate level of Midy.</p>
-          <pre><code class="language-javascript">import { MidyGMLite as Midy } from "midy/dist/midy-GMLite.min.js";
+          <pre><code class="language-javascript">// import { MidyGMLite as Midy } from "midy/dist/midy-GMLite.min.js";
 // import { MidyGM1 as Midy } from "midy/dist/midy-GM1.min.js";
 // import { MidyGM2 as Midy } from "midy/dist/midy-GM2.min.js";
 // import { Midy } from "midy/dist/midy.min.js";
+import { Midy } from "midy/dist/midy.wasm.js";
 
 const audioContext = new AudioContext();
 if (audioContext.state === "running") await audioContext.suspend();
