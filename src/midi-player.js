@@ -155,11 +155,12 @@ export class MIDIPlayer {
   }
 
   startTimer() {
-    const endTime = this.midy.totalTime;
     this.stopTimer();
     let lastSeconds = -1;
     const update = () => {
+      // Display and seek bar use position time (original-tempo seconds).
       const now = this.midy.currentTime();
+      const endTime = this.midy.totalTime || 1;
       if (this.currTimeNode) {
         const seconds = Math.ceil(now);
         if (seconds !== lastSeconds) {
@@ -167,8 +168,8 @@ export class MIDIPlayer {
           this.currTimeNode.textContent = this.formatTime(seconds);
         }
       }
-      if (this.seekBarNode) {
-        this.seekBarNode.value = now / endTime;
+      if (this.seekBarNode && !this.isSeeking) {
+        this.seekBarNode.value = Math.min(1, now / endTime);
       }
       this.timer = requestAnimationFrame(update);
     };
@@ -530,7 +531,7 @@ export class MIDIPlayer {
     );
     seekBar.oninput = (event) => {
       this.isSeeking = true;
-      const time = event.target.value * this.midy.totalTime;
+      const time = event.target.value * (this.midy.totalTime || 1);
       this.midy.seekTo(time);
       if (this.currTimeNode) {
         this.currTimeNode.textContent = this.formatTime(time);
