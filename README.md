@@ -16,6 +16,8 @@
 - Sheet music
   - [alphaTab Player](https://marmooo.github.io/alphatab-player/) - Play sheet
     music with alphaTab
+  - [OSMD Player](https://marmooo.github.io/osmd-player/) - Play sheet music
+    with OSMD
 
 ## Usage
 
