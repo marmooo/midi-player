@@ -18,6 +18,8 @@
     music with alphaTab
   - [OSMD Player](https://marmooo.github.io/osmd-player/) - Play sheet music
     with OSMD
+  - [Verovio Player](https://marmooo.github.io/verovio-player/) - Play sheet
+    music with Verovio
 
 ## Usage
 
