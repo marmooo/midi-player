@@ -9,11 +9,12 @@
   - [Basic usage](https://marmooo.github.io/midi-player/)
   - [@marmooo/piano-visualizer](https://marmooo.github.io/piano-visualizer) -
     Beautiful piano visualizer
-  - [Free MIDI](https://marmooo.github.io/free-midi/) - Free MIDI search for
-    everyone. Free to listen, copy, play, etc.
+  - [Free MIDI](https://marmooo.github.io/free-midi/) - A collection of free
+    MIDI files
   - [Humidy](https://marmooo.github.io/humidy/) - GM2 MIDI mixer app
   - [Timidy](https://marmooo.github.io/timidy/) - Timidity++ style MIDI player
 - Sheet music
+  - [Free Scores](https://marmooo.github.io/free-scores/) - A collection of free
   - [alphaTab Player](https://marmooo.github.io/alphatab-player/) - Play sheet
     music with alphaTab
   - [OSMD Player](https://marmooo.github.io/osmd-player/) - Play sheet music
